@@ -1,0 +1,10 @@
+ion-content {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  ion-list {
+    flex: 1;
+    overflow-y: auto;
+  }
+  

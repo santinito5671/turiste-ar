@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="Volver()">
+        <ion-icon name="arrow-back"></ion-icon> Volver
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Seleccionar Fecha</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-datetime
+    displayFormat="MM/DD/YYYY"
+    [(ngModel)]="selectedDate"
+    (ionChange)="onDateChange($event)">
+  </ion-datetime>
+  <ion-button expand="full" (click)="confirmDate()">
+    Confirmar Fecha
+  </ion-button>
+</ion-content>

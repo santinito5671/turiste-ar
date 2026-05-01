@@ -1,0 +1,36 @@
+{
+  "name": "@bluehalo/ngx-leaflet",
+  "description": "Angular.io components for Leaflet",
+  "version": "18.0.2",
+  "author": "BlueHalo, LLC",
+  "copyright": "Copyright BlueHalo 2007-2024 - All Rights Reserved.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bluehalo/ngx-leaflet.git"
+  },
+  "dependencies": {
+    "@angular-devkit/build-angular": "^18.2.10",
+    "@angular/animations": "^18.2.10",
+    "@angular/common": "18",
+    "@angular/core": "18",
+    "@angular/fire": "^18.0.1",
+    "@angular/forms": "^18.2.9",
+    "@angular/platform-browser-dynamic": "^18.2.9",
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/geolocation": "^6.0.1",
+    "@ionic/angular": "^8.3.3",
+    "@ionic/angular-toolkit": "^12.1.1",
+    "angular-calendar": "^0.31.1",
+    "date-fns": "^4.1.0",
+    "jspdf": "^2.5.2",
+    "leaflet": "^1.9.4",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "18.2.10",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

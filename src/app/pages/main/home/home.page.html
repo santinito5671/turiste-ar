@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar style="padding: 5px 15px;">
+    <div class="navbar-content" style="display: flex; align-items: center; width: 100%;">
+      <ion-title style="max-width: 500px;">
+        <b style="color: var(--ionic-color-base)">TuristeAR</b> - Buscador de lugares turísticos
+      </ion-title>
+      <div class="search-container" style="display: flex; width: 100%; margin-left: 100px; align-items: center; padding: 0 10px; border-radius: 3px; border: 3px solid gray;">
+        <!-- Input de búsqueda -->
+        <ion-input #searchInput placeholder="¿Qué zona o calle te gustaría visitar?"
+          (keyup.enter)="buscarLugar(searchInput.value.toString())"
+          style="width: 100%; caret-color: transparent;">
+        </ion-input>
+        <!-- Botón de búsqueda -->
+        <ion-buttons slot="end">
+          <ion-button (click)="buscarLugar(searchInput.value.toString())" color="primary" style="font-size: 14px; padding: 5px 10px; display: flex; align-items: center;">
+            <ion-icon name="search-outline" style="font-size: 20px;"></ion-icon>
+          </ion-button>
+        </ion-buttons>
+      </div>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <!-- Botón flotante para ubicar al usuario debajo del buscador -->
+  <ion-fab vertical="top" horizontal="end" slot="fixed" style="top: 40px; right: 15px;">
+    <ion-fab-button (click)="ubicarusuario()">
+      <ion-icon name="locate-outline"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+  
+  <!-- Contenedor del Mapa -->
+  <div id="mapId"></div>
+
+  <!-- Botón para ver citas -->
+  <ion-button expand="full" routerLink="/citas" style="margin-top: 10px; font-size: 18px;">
+    Ver Agenda
+  </ion-button>
+
+  <!-- Botón de cerrar sesión -->
+  <ion-button size="small" (click)="signOut()" style="margin-top: 10px;">
+    cerrar sesión
+  </ion-button>
+</ion-content>

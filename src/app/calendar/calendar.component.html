@@ -1,0 +1,17 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Calendario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div *ngIf="selectedPlace">
+    <h2>{{ selectedPlace }}</h2>
+    <ion-button (click)="askForDate()">Seleccionar Fecha</ion-button>
+  </div>
+  <angular-calendar
+    [view]="'month'"
+    [viewDate]="new Date()"
+    [events]="events">
+  </angular-calendar>
+</ion-content>

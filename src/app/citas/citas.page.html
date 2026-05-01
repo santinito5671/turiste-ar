@@ -1,0 +1,31 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="Volver()">
+        <ion-icon name="arrow-back"></ion-icon>
+        Volver
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Agenda</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item *ngFor="let item of (agendaItems | async)" style="display: flex; flex-direction: column; align-items: flex-start;">
+      <div>
+        <h2>{{ item.lugar }}</h2>
+        <!-- Formatear la fecha a día/mes/año -->
+        <p style="font-style: normal; margin-top: 10px; font-family: 'Arial', sans-serif; font-weight: bold;">
+          Fecha: {{ item.fecha | date:'dd/MM/yyyy' }}
+        </p>
+        <p style="font-style: normal; margin-top: 5px; font-family: 'Arial', sans-serif; font-weight: bold;">
+          Hora: {{ item.fecha | date:'HH:mm' }}
+        </p>
+      </div>
+      <ion-button (click)="deleteAgendaItem(item.id)" color="danger" style="align-self: flex-end; margin-left: 20px;">
+        Borrar
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>
